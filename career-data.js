@@ -1,5 +1,40 @@
 window.CAREER_PROJECTS = [
   {
+    "id": "personal-investment-content-workflow",
+    "company": "personal",
+    "category": "AI 应用",
+    "title": "段永平观点自动同步与内容 Agent",
+    "role": "个人项目 · 产品设计、AI 协作开发、流程验收与迭代",
+    "summary": "将人工追踪观点、整理上下文和跨平台改稿，转成定时发现、去重、AI 起草审校与人工审核的内容工作流。",
+    "actions": [
+      "搭建 GitHub Actions 小时级调度，结合两个公开归档补充原文、提问与上下文；按来源标识和内容去重，来源冲突或信息不足时暂缓处理。",
+      "将选题、分析成稿和独立审校拆成多次模型调用，保留完整原话与来源证据；以程序校验平台格式，并设置有限修订次数和调用预算。",
+      "设计私有队列与发布状态管理，区分待审、已提交、结果未知和已核验；保留回执，未知结果不自动重发，支持失败记录与恢复。",
+      "用真实历史内容完成 X 与小红书的提交及公开全文核验；根据内容复核与平台反馈，将流程迭代为逐篇人工确认，确认绑定稿件版本与目标平台。"
+    ],
+    "delivery": "已实现定时采集、上下文补充、AI 起草审校、去重与回执管理，并完成历史样本双平台端到端验收；项目架构和作品示例已公开。",
+    "stage": "截至 2026.11 最新记录：监测与初稿处理已运行，自动发送关闭；小红书改为本人手动发布，X 中英图卡发送尚待验收。",
+    "modules": [],
+    "categories": [
+      "AI 应用"
+    ],
+    "links": [
+      {
+        "label": "GitHub 项目与架构",
+        "url": "https://github.com/banyunfeibyf/duan-content-workflow-showcase"
+      },
+      {
+        "label": "查看 X 账号",
+        "url": "https://x.com/mikelee2904"
+      },
+      {
+        "label": "小红书历史作品（可见性未核验）",
+        "url": "https://www.xiaohongshu.com/explore/6afac935000000002a029f8d"
+      }
+    ],
+    "image": "content-workflow.png"
+  },
+  {
     "id": "personal-adaptive-model-router",
     "company": "personal",
     "category": "AI 应用",
@@ -22,29 +57,6 @@ window.CAREER_PROJECTS = [
         "url": "https://github.com/banyunfeibyf/adaptive-router-bench"
       }
     ]
-  },
-  {
-    "id": "personal-investment-content-workflow",
-    "company": "personal",
-    "category": "AI 应用",
-    "title": "投资观点内容工作流",
-    "role": "个人项目：产品设计、AI 协作实现与人工内容审核",
-    "summary": "围绕投资观点整理，串联内容发现、上下文补充、AI 辅助起草和人工确认。",
-    "actions": [
-      "规划内容来源与定时检查，使用第三方归档发现观点，以另一来源补充提问、上下文和图片链接，并通过来源标识防重。",
-      "设计 AI 辅助筛选、起草和单独复核，并为原文冲突、信息不足等情况保留人工核对或暂缓处理。",
-      "建立看稿、反馈修改和逐篇确认环节，明确 X 与小红书的不同处理方式。"
-    ],
-    "delivery": "内容监测与辅助处理运行中；自动发送关闭。小红书由本人手动发布，X 中英图卡发送链路尚未验收。",
-    "stage": "个人实践；以当前运行状态为准",
-    "modules": [],
-    "categories": ["AI 应用"],
-    "links": [
-      {"label": "GitHub 项目与架构", "url": "https://github.com/banyunfeibyf/duan-content-workflow-showcase"},
-      {"label": "查看 X 账号", "url": "https://x.com/mikelee2904"},
-      {"label": "小红书历史作品（可见性未核验）", "url": "https://www.xiaohongshu.com/explore/6afac935000000002a029f8d"}
-    ],
-    "image": "content-workflow.png"
   },
   {
     "id": "alipay-value-mixing",
@@ -287,16 +299,17 @@ window.CAREER_PROJECTS = [
     "id": "alipay-ai-task-creation",
     "company": "alipay",
     "category": "AI 应用",
-    "title": "AI 辅助保量任务创建",
-    "role": "业务工作流的产品需求、交互与验收设计",
-    "summary": "把需求识别、参数补齐与人工确认组织成任务创建流程，推进 AI 能力与既有平台衔接。",
+    "title": "AI 对话创建中控保量任务",
+    "role": "产品负责人 · 业务流程、交互、规则校验与评测设计",
+    "summary": "针对业务需求分散、后台填写繁琐及配置易错，设计“读取需求—对话补参—人工确认—创建任务”，让操作从逐项录入转向审核确认。",
     "actions": [
-      "设计需求识别与参数预填流程，对缺失信息组织追问并由用户确认。",
-      "将业务校验、原平台操作记录和异常人工兜底纳入方案与验收。",
-      "基于历史任务设计识别与确认流程的评测，协同研发推进能力上线。"
+      "设计文本与截图需求识别、结构化任务草稿及字段证据溯源；只对缺失、冲突、低置信度或必填参数追问，并聚合为标准确认卡片。",
+      "梳理展位二次确认、投放对象识别、周期冲突、预算及素材可投性等提交前校验，明确首期支持范围与人工确认边界。",
+      "设计创建与更新接口衔接、提交前复校验、原后台操作留痕及异常草稿兜底，保留原有看板与人工处理入口。",
+      "基于历史真实任务设计前置评测：由模型生成正常、缺字段和冲突等模拟对话，评估运行模型的字段识别、必要追问、风险拦截和最终草稿准确性。"
     ],
-    "delivery": "任务创建 AI 能力已上线，正式业务场景应用尚待推进。",
-    "stage": "能力已上线；待正式场景应用",
+    "delivery": "完成 PRD、对话交互、业务校验和模型评测方案，协同研发推进任务创建 AI 能力上线。",
+    "stage": "任务创建能力已上线；正式业务场景应用及配置准确率、创建耗时等效果待验证。",
     "modules": [],
     "categories": [
       "平台建设"
@@ -509,3 +522,4 @@ window.CAREER_PROJECTS = [
     "modules": []
   }
 ];
+
