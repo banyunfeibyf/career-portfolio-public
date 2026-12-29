@@ -1,5 +1,39 @@
 window.CAREER_PROJECTS = [
   {
+    "id": "personal-blurstep-sop-recorder",
+    "company": "personal",
+    "category": "AI 应用",
+    "title": "BlurStep · 100% 本地隐私操作指南录制 Chrome 插件",
+    "role": "个人项目 · 差评切入定位、产品架构、AI 协作开发、量化评测与商店上架",
+    "summary": "切入 Scribe/Tango 等指南工具“强制上传云端 + 付费打码”的痛点，做成 100% 本地处理、截屏即永久磨砂打码、支持因果剪枝与可选本地 AI 的免费 Chrome MV3 插件。",
+    "actions": [
+      "需求与差异化定位：基于海外竞品低星差评，锁定“隐私合规 + 零云端上传 + 免费可用”切口，明确单用途边界与最小权限清单（无静态全网权限、0 KB 云端请求），支持 7 语种原生 MV3 国际化（en/ja/ko/es/fr/de/zh_CN）。",
+      "核心隐私与体验机制：设计“采集即脱敏（Burn-on-Capture）”管线，穿透 Open Shadow DOM 与可编辑区识别邮箱、卡号（Luhn）、IBAN（Mod-97）、密钥、手机号、账密等敏感信息，在写入 IndexedDB 前经 OffscreenCanvas 永久磨砂固化并立即丢弃原图，扫描异常时默认 fail-closed。",
+      "录制提效与本地 AI 闭环：设计自动/手动独立开关、跨平台手动补录快捷键（Alt+Shift+S）与 L1 规则因果剪枝（约 1 ms 折叠无效点击、支持一键恢复）；按需对接 Ollama / LM Studio / MLX / WebLLM / Chrome Gemini Nano 等纯本机 AI，页面加载时不主动探测端口以保证零控制台报错。",
+      "评测验收与公开发布：建设单元测试、L1 剪枝与 PII 识别基准、海外真实站点 E2E、包体积/零外链审计及跨模型全链路 QA 验收；完成独立多语种/GEO 产品官网（含 llms.txt / sitemap.xml / 隐私政策）部署，并打包 2.17 MB 正式包完成 Chrome 应用商店提审。"
+    ],
+    "delivery": "已交付 v1.0.0 正式包（2.17 MB）与线上产品官网；离线验收通过：单元测试 45/45、L1 因果剪枝冗余步骤 66→17（-74%，关键步召回 100%）、PII 检测 F1 100%、海外 5 类 SaaS + 3 个真实站点 E2E 零外发请求、7 语种×47 条文案校验通过。",
+    "stage": "截至 2026.12：产品官网已上线，Chrome 应用商店已提交审核（Item ID: ddehpllllchmgpcjckilhdnmlbhnajih，待审核）；正式上架后的真实用户留存与自然获客尚待验证。",
+    "modules": [],
+    "categories": [
+      "AI 应用",
+      "平台建设"
+    ],
+    "links": [
+      {
+        "label": "产品官网与隐私说明",
+        "url": "https://banyunfeibyf.github.io/blurstep/"
+      },
+      {
+        "label": "GitHub 公开主页仓库",
+        "url": "https://github.com/banyunfeibyf/blurstep"
+      }
+    ],
+    "image": "blurstep-preview.png",
+    "imageAlt": "BlurStep 本地操作指南录制与自动磨砂打码前后对比图，点击查看大图",
+    "imageLabel": "查看产品能力对比大图"
+  },
+  {
     "id": "personal-investment-content-workflow",
     "company": "personal",
     "category": "AI 应用",

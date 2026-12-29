@@ -10,7 +10,7 @@
     kuaishou:{name:'快手',period:'2023.02 — 2023.12',role:'策略产品经理 · 达人营销商单',summary:'负责商单流量分发模块，衔接预估、自然分发与商业补量。'},
     baidu:{name:'百度',period:'2021.06 — 2023.01',role:'产品经理 · 垂类搜索与广告变现',summary:'负责招商加盟搜索与站内渠道变现，做过 Query 处理、泛化召回、重排分配及转化预估协作。'},
     cfl:{name:'华夏幸福',period:'2019.07 — 2021.06',role:'产品经理 · 产业大数据',summary:'围绕潜在投资企业识别，将模型预测、专家复核与订阅交付衔接起来。'},
-    personal:{name:'个人项目',period:'持续实践',role:'AI 与内容工作流',summary:'以个人兴趣为起点，探索来源整理、AI 协作与人工审核。'}
+    personal:{name:'个人项目',period:'持续实践',role:'AI 应用与独立产品',summary:'从真实痛点出发，覆盖需求定位、AI 协作实现、量化评测与公开发布。'}
   };
   let companyFilter='all';
   function renderStrengths(role){
@@ -19,7 +19,7 @@
     $('strengths-grid').innerHTML=items.map((item,i)=>`<article><span class="strength-index">0${i+1}</span><h3>${esc(item.title)}</h3><p class="strength-source">${esc(item.source)}</p><p>${esc(item.text)}</p><a href="${item.projectId?'#'+item.projectId:item.anchor||'#career-projects'}" ${item.projectId?'data-open-project="'+item.projectId+'"':''}>看具体经历 ↗</a></article>`).join('');
   }
   function projectMarkup(p,i){
-    return `<details class="career-project" id="${p.id}"><summary><span class="career-index">${String(i+1).padStart(2,'0')}</span><span class="career-heading"><strong>${esc(p.title)}</strong><span>${esc(p.summary)}</span></span><span class="career-category">${esc(p.category)}</span><span class="expand-icon" aria-hidden="true">＋</span></summary><div class="career-body"><div><h4>我做了什么</h4><p class="career-role">${esc(p.role)}</p><ul>${p.actions.map(a=>`<li>${esc(a)}</li>`).join('')}</ul></div><div><h4>交付与阶段</h4><p>${esc(p.delivery)}</p>${p.stage!=='项目实践'?`<p class="career-stage">${esc(p.stage)}</p>`:''}${p.links?`<div class="personal-links">${p.links.map(link=>`<a href="${esc(link.url)}" target="_blank" rel="noopener noreferrer">${esc(link.label)}</a>`).join('')}</div>`:''}${p.image?`<a class="workflow-diagram" href="${esc(p.image)}" target="_blank" rel="noopener noreferrer"><img src="${esc(p.image)}" alt="投资观点内容工作流架构图，点击查看大图" loading="lazy"><span>查看工作流架构大图</span></a>`:''}</div></div></details>`;
+    return `<details class="career-project" id="${p.id}"><summary><span class="career-index">${String(i+1).padStart(2,'0')}</span><span class="career-heading"><strong>${esc(p.title)}</strong><span>${esc(p.summary)}</span></span><span class="career-category">${esc(p.category)}</span><span class="expand-icon" aria-hidden="true">＋</span></summary><div class="career-body"><div><h4>我做了什么</h4><p class="career-role">${esc(p.role)}</p><ul>${p.actions.map(a=>`<li>${esc(a)}</li>`).join('')}</ul></div><div><h4>交付与阶段</h4><p>${esc(p.delivery)}</p>${p.stage!=='项目实践'?`<p class="career-stage">${esc(p.stage)}</p>`:''}${p.links?`<div class="personal-links">${p.links.map(link=>`<a href="${esc(link.url)}" target="_blank" rel="noopener noreferrer">${esc(link.label)}</a>`).join('')}</div>`:''}${p.image?`<a class="workflow-diagram" href="${esc(p.image)}" target="_blank" rel="noopener noreferrer"><img src="${esc(p.image)}" alt="${esc(p.imageAlt||'投资观点内容工作流架构图，点击查看大图')}" loading="lazy"><span>${esc(p.imageLabel||'查看工作流架构大图')}</span></a>`:''}</div></div></details>`;
   }
   function themeMarkup(theme){
     const cases=theme.projectIds.map(id=>byId[id]).filter(Boolean);
