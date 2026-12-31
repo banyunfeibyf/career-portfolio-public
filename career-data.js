@@ -14,7 +14,7 @@ window.CAREER_PROJECTS = [
       "出海冷启动与增长设计（合规命名 + SEO/GEO 双友好）：以“先限时免费插件拿真实口碑与邮箱反馈（ddun2904@gmail.com）”降低冷启动摩擦；规避在商店主标题蹭竞品商标的审核红线，改为独立官网对比页、7 语种原生国际化及 llms.txt / JSON-LD / sitemap 面向传统搜索与 AI 搜索（GEO）双优化，并配套痛点原产地社区（Reddit/HN/PH）冷启动方案。"
     ],
     "delivery": "已交付 v1.0.0 正式包（2.17 MB）与线上产品官网；离线验收全部通过：单测 45/45、L1 因果剪枝冗余步骤 66→17（-74%，关键步召回 100%）、PII 检测 F1 100%、海外 5 类 SaaS + 3 个真实站点 E2E 零外发请求、7 语种×47 条文案与零控制台报错校验通过。",
-    "stage": "截至 2026.12：产品官网已上线，Chrome 应用商店已提交审核（Item ID: ddehpllllchmgpcjckilhdnmlbhnajih，待审核）；正式上架后的真实用户留存与自然获客尚待验证。",
+    "stage": "截至 2026.12：产品官网已上线，Chrome 应用商店已正式过审上架（Item ID: ddehpllllchmgpcjckilhdnmlbhnajih）；正式上架后的真实用户留存与自然获客尚待验证。",
     "modules": [],
     "categories": [
       "AI 应用",
@@ -22,12 +22,16 @@ window.CAREER_PROJECTS = [
     ],
     "links": [
       {
+        "label": "Chrome 应用商店正式下载",
+        "url": "https://chromewebstore.google.com/detail/blurstep-%E2%80%94-free-local-ste/ddehpllllchmgpcjckilhdnmlbhnajih"
+      },
+      {
         "label": "产品官网与隐私说明",
         "url": "https://banyunfeibyf.github.io/blurstep/"
       },
       {
         "label": "GitHub 公开主页仓库",
-        "url": "https://github.com/banyunfeibyf/blurstep"
+        "url": "https://github.com/banyunfei/blurstep"
       }
     ],
     "image": "blurstep-preview.png",
